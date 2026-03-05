@@ -1,0 +1,15 @@
+label{
+    background-color:#1be309;
+    width: 10%;
+}
+
+table, th, td {
+    background-color: rgb(244, 255, 127);
+    border-radius: 10px;
+    border: 1px solid black;
+    color: rgb(74, 142, 6);
+}
+
+th{
+    background-color: rgb(191, 191, 191);    
+}
